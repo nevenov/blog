@@ -2,3 +2,11 @@
 Thumbs.db
 _notes/
 allinfo.php
+
+# user-uploaded content (keep only the files that ship with the product)
+SimpleBlogPHP_*/upload/**
+!SimpleBlogPHP_*/upload/index.html
+SimpleBlogPHP_*/userfiles/**
+!SimpleBlogPHP_*/userfiles/**/
+!SimpleBlogPHP_*/userfiles/**/index.html
+!SimpleBlogPHP_*/userfiles/.htaccess
